@@ -1,5 +1,5 @@
 # Algorithmes d'Aide à la Résolution des Problèmes du TFJM 2027
-Ce dépôt contient des algorithmes permettant de faire des tests rapidement pour certaines question des problèmes du concours de recherche TFJM² (édition 2027)
+Ce dépôt contient des algorithmes permettant de faire des tests rapidement pour certaines questions des problèmes du concours de recherche mathématique du TFJM² (édition 2027)
 
 
 Propositions de programmes:
